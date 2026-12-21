@@ -1,6 +1,6 @@
 {
     "name": "se7enxweb/exponential-platform-multi-kernel-profile-exponential",
-    "description": "Exponential Platform Multi-Kernel Bridge profile for Exponential installations as targets (DXP, Nexus and Legacy, lines 2.5 to 6.x; proxy only): supported versions, transport and conformance probes.",
+    "description": "Profile for Exponential installations as targets of the Exponential Platform Multi-Kernel bundle: run an Exponential 6 site or another platform line behind a newer platform, with signed identity, namespaced cache tags, one purge and conformance checks, from DXP 2.5 to 6.x.",
     "type": "exponential-mkb-profile",
     "license": "GPL-2.0-or-later",
     "homepage": "https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-exponential",
@@ -17,11 +17,17 @@
         }
     ],
     "keywords": [
+        "cms",
+        "composer",
+        "conformance",
         "exponential",
-        "platform",
+        "exponential-cms",
+        "exponential-platform",
         "multi-kernel",
+        "php",
+        "platform",
         "profile",
-        "exponential"
+        "symfony"
     ],
     "require": {
         "php": ">=7.4"

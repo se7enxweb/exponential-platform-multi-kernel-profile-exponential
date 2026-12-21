@@ -2,7 +2,7 @@
 
 ## Unreleased (1.x)
 
-Nothing is released yet. Profile schema 1.
+Profile schema 1.
 
 - Added: `platform.yaml`, the profile for Exponential Platform installations (DXP, Nexus) as targets of
   another platform: front page, the platform login form, missing page; signed identity.
