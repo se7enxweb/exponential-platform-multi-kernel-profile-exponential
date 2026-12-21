@@ -50,3 +50,9 @@ The scripts in `bin/` pass PHPStan level 8 and the Symfony coding standard, both
 ## License
 
 GPL-2.0-or-later. See `LICENSE`.
+
+## Platform targets
+
+`profile.yaml` describes Exponential (Legacy) targets. `platform.yaml` describes Exponential Platform
+installations (DXP and Nexus) as targets of another platform; run it with
+`bin/console exponential:kernel:conformance <instance> --profile-file=vendor/se7enxweb/exponential-platform-multi-kernel-profile-exponential/platform.yaml`.

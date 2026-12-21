@@ -1,0 +1,37 @@
+# Exponential Platform Multi-Kernel Bridge profile: Exponential Platform installations (DXP and Nexus,
+# lines 2.5 to 6.x) as targets of another platform; proxy only. The Legacy-only kernel uses profile.yaml.
+# Schema: profile.schema.json (schema 1). Use with: kernel:conformance <name> --profile-file=<this file>.
+schema: 1
+name: exponential-platform
+kernel: exponential
+description: Exponential Platform installations (DXP and Nexus, lines 2.5 to 6.x; proxy only)
+upstream:
+  package: se7enxweb/exponential-platform-dxp
+  releases: https://github.com/se7enxweb/exponential-platform-dxp/releases
+versions:
+  '6': supported
+  '5': supported
+  '4': supported
+  '3': supported
+  '2': supported
+transport:
+  type: http
+identity: assertion
+cookies: path
+cache_tag_header: xkey
+conformance:
+  probes:
+  - name: front page
+    path: /
+    expect:
+      status:
+      - 200
+      body_contains: <html
+  - name: login form
+    path: /login
+    expect:
+      status:
+      - 200
+      body_contains: name="_username"
+  missing_path: /__mkb_conformance_missing__
+  p95_ms: 1500

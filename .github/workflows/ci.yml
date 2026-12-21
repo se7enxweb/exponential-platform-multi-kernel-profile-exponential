@@ -21,7 +21,7 @@ jobs:
           tools: composer:v2, php-cs-fixer:3
       - run: composer update --no-interaction --no-progress --prefer-dist
       - name: Profile schema
-        run: php bin/validate-profile
+        run: php bin/validate-profile && php bin/validate-profile platform.yaml
       - name: PHPStan (phpstan.neon.dist)
         run: |
           composer require --dev phpstan/phpstan:^2.1 --no-interaction --no-progress --quiet
